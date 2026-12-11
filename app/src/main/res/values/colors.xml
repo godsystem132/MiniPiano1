@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#7F77DD</color>
+    <color name="primary_dark">#534AB7</color>
+    <color name="primary_light">#EEEDFE</color>
+    <color name="key_white">#FFFFFF</color>
+    <color name="key_black">#2C2C2A</color>
+    <color name="key_border">#888780</color>
+    <color name="key_pressed">#AFA9EC</color>
+    <color name="success">#1D9E75</color>
+    <color name="error">#D85A30</color>
+    <color name="key_black_pressed">#5F5E5A</color>
+    <color name="success_light">#E1F5EE</color>
+    <color name="error_light">#FAECE7</color>
+    <color name="screen_bg">#FFFFFF</color>
+    <color name="text_main">#2C2C2A</color>
+
+</resources>

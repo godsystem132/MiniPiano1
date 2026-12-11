@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><color name="screen_bg">#1C1B22</color>
+    <color name="text_main">#ECEAF7</color>
+    <color name="primary_light">#3C3489</color>
+    <color name="success_light">#04342C</color>
+    <color name="error_light">#4A1B0C</color></resources>
